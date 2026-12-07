@@ -37,6 +37,10 @@ The system has evolved from exploratory single-generation research into a struct
 
 The public reports do **not** claim a proof of the Riemann Hypothesis or any other major open problem. No result in these milestones passed the project's highest independent verification standard. The primary evidence of progress is methodological: better rejection of weak claims, stronger preservation of objections, clearer proof obligations, and more disciplined generational transfer.
 
+## Separate reproducible mathematics
+
+The [GF(2) polynomial multiplication repository](https://github.com/animaresearch/gf2-poly-mult-rank-experiments#research-index) provides [explicit formulas](https://github.com/animaresearch/gf2-poly-mult-rank-experiments/blob/main/research-2026-12-07/FORMULAS.md), verifier code, and computational records. Those artifacts verify the stated mathematics, not the Salon prototype or its generational performance.
+
 ## Repository scope
 
 This repository is a portfolio-level public record. It intentionally excludes private memory databases, raw model transcripts, credentials, unpublished implementation details, patent-sensitive mechanisms, and internal research artifacts.
